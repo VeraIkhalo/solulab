@@ -4,8 +4,8 @@
   "description": "A robust payment processing system with retry logic, idempotency, and concurrency control",
   "main": "src/app.js",
   "scripts": {
-    "start": "node init && node src/app.js",
-    "dev": "node init && nodemon src/app.js",
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
     "test": "jest --coverage",
     "test:watch": "jest --watch"
   },
